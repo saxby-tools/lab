@@ -73,6 +73,12 @@ recall/              the recall arm
   results/seed-N/    one JSON line per query per cell, and round 3's
                      extracted facts per note
   results/summary/   the tables the report quotes
+  hermes-lancedb-remote.py
+                     a Dec. 17 rerun of B6 through the plugin's remote
+                     mode; a check on the plugin, not a round of this
+                     report. data.md has the dated line
+  results-remote/    that rerun's rows and summary
+  results-local/     its control, the same calls with no server
 personality/         the personality arm
   config.yaml        the Hermes config each sample starts from
   SOUL.md            the fixed persona under every preset
