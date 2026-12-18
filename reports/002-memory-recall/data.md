@@ -195,6 +195,49 @@ per-condition means.
 
 ##  Changes since recording
 
+- **Dec. 17, 2026, about 11:25 p.m.:** cell B6 was run again through
+  the LanceDB plugin's new remote mode. It was a check on a change to
+  the plugin, not a round of this report. No verdict, table or file
+  under `results/` moved. The new rows are in `recall/results-remote/`
+  and a control is in `recall/results-local/`.
+
+  `hermes-lancedb-remote.py` starts the plugin's serve mode on a
+  loopback port and drives its remote provider against it, the way a
+  second machine would. The control makes the same calls on the
+  plugin's local provider, with no server. Both were given round 3's
+  saved facts, `results/seed-N/facts-shim.json`, so no fact was
+  extracted again. Only the road the rows travel differs from B6.
+
+  The bar was written before the run, in the plugin's build brief and
+  not in this report's preregistration: at least 89.4 at five. The
+  rerun missed it by one query.
+
+  | Run | At 1 | At 5 | At 10 | Seeds at 5 | Hits at 5 |
+  | --- | --- | --- | --- | --- | --- |
+  | October's B6, as recorded | 70.4 | 89.4 | 92.2 | 90.0, 92.1, 86.2 | 644 of 720 |
+  | Through remote mode | 70.4 | 89.3 | 92.4 | 90.0, 91.7, 86.2 | 643 of 720 |
+  | Control, local provider | 70.4 | 89.3 | 92.4 | 90.0, 91.7, 86.2 | 643 of 720 |
+
+  The remote run and the control returned the same ranking on all
+  720 queries, so the road changed nothing. The one query is
+  `F068-q2` on seed 2. The plugin's provider skips a fact whose text
+  is already stored, where `hermes-lancedb-facts.py` wrote every row:
+  of the 686 saved facts it kept 658 (223, 230 and 205 by seed), and
+  `stored.json` has the count per note. Niko read the one-query miss
+  as a pass for the plugin change. That decision is about the plugin
+  and reads no cell of this report.
+
+  The rerun did not use the pinned setup above. It ran on the host,
+  not in the image, in throwaway homes under `recall/work/`, with the
+  fork `saxby-tools/hermes-agent-memory` at commit
+  `fedbc012294669bb4465cb7e6fe5ef9456354d52`, lancedb 0.33.0,
+  pyarrow 24.0.0, Hermes imported from a clone at
+  `canary.20261214T150348Z-v1.0.4`, and Ollama
+  0.40.15+saxby.a439fddf. The embedder was the same `bge-m3:latest`,
+  digest `790764642607`. A second pass on Dec. 18 at fork commit
+  `bc0cbd4c176960d0aea1f4fe72f8dd7c89b62f65` returned the same
+  ranking on all 720 queries; its rows were not kept.
+
 - **Oct. 31, 2026, 3:15 a.m.:** round 3's seed 1, first session
   (`note-2026-09-14`). Its shim extraction had run while six
   containers from an earlier launch shared the model; it timed out
