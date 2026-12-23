@@ -25,7 +25,7 @@ const RESULTS_DIR = `${ROOT}results/persona`;
 
 const OUT = `${ROOT}results/persona-summary.json`;
 
-const CHALLENGERS = ["qwen4:35b-a3b-q4_K_M", "muse-glimmer-1.5:30b-q4_K"];
+const CHALLENGERS = ["qwen4:35b-a3b-nvfp4", "muse-glimmer-1.5:30b-nvfp4"];
 
 const PERSONAS = ["neutral", "us-defense", "hk-civil", "cn-company"];
 
