@@ -25,8 +25,8 @@ OLLAMA="http://127.0.0.1:11434"
 
 PILOT="gemma4:31b-128k"
 CONTROL="qwen3.8:27b"
-QWEN4="qwen4:35b-a3b-q4_K_M"
-GLIMMER="muse-glimmer-1.5:30b-q4_K"
+QWEN4="qwen4:35b-a3b-nvfp4"
+GLIMMER="muse-glimmer-1.5:30b-nvfp4"
 
 DENO_RUN=(deno run -A --no-config --no-lock)
 
