@@ -320,6 +320,15 @@ Times are EST on Dec. 23, 2026.
   Qwen4 and `3f2693b5ab12` for Glimmer. Ollama reports the Qwen4 tag
   as `Q4_K_M` with 56.4B parameters and the Glimmer tag as `Q4_K_S`
   with 27.9B. Those are recorded as reported.
+- **12:55 a.m., before any contestant ran: the challengers are
+  tested as MLX builds.** Asked whether to pull and test the MLX
+  builds instead of the GGUF ones, Niko answered "Use MLX builds".
+  R3-Q4 is now `qwen4:35b-a3b-nvfp4` and R3-MG is
+  `muse-glimmer-1.5:30b-nvfp4`, the same engine and 4-bit format as
+  the control. On Dec. 22 ollama.com listed them as `3586b16b4539`
+  and `4cf00de1d524`. The GGUF tags named in the plan are not run.
+  The cells, the metric, the decision rule, the persona gate and the
+  hypotheses are unchanged.
 - **12:40 a.m.: a load check, not a task.** Each challenger was sent
   "Reply with the single word: ready" once, to prove it loads on this
   Ollama build. Both answered and both thought first. No task was
