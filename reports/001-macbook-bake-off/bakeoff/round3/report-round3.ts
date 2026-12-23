@@ -21,12 +21,12 @@ const PERSONA = `${RESULTS_DIR}/persona-summary.json`;
 
 const CONTROL = "qwen3.8:27b";
 
-const CHALLENGERS = ["qwen4:35b-a3b-q4_K_M", "muse-glimmer-1.5:30b-q4_K"];
+const CHALLENGERS = ["qwen4:35b-a3b-nvfp4", "muse-glimmer-1.5:30b-nvfp4"];
 
 const CELLS: Record<string, string> = {
   "qwen3.8:27b": "R3-Q38",
-  "qwen4:35b-a3b-q4_K_M": "R3-Q4",
-  "muse-glimmer-1.5:30b-q4_K": "R3-MG",
+  "qwen4:35b-a3b-nvfp4": "R3-Q4",
+  "muse-glimmer-1.5:30b-nvfp4": "R3-MG",
 };
 
 const TASK_COUNT = 16;
