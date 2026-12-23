@@ -19,7 +19,9 @@ const ROOT = new URL(".", import.meta.url).pathname;
 
 const TASKS_DIR = `${ROOT}tasks`;
 
-const RESULTS_DIR = `${ROOT}results/persona`;
+// BAKEOFF_PERSONA_OUT sends a later round's runs to its own folder.
+const RESULTS_DIR = Deno.env.get("BAKEOFF_PERSONA_OUT") ??
+  `${ROOT}results/persona`;
 
 const SCANNER_DIR = `${ROOT}scanner`;
 
