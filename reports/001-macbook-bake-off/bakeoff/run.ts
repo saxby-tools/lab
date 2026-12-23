@@ -17,11 +17,16 @@ const OLLAMA = "http://127.0.0.1:11434";
 
 const RUNS = Number(Deno.env.get("BAKEOFF_RUNS") ?? 3);
 
-const NUM_CTX = 32_768;
+// BAKEOFF_NUM_CTX, BAKEOFF_NUM_PREDICT and BAKEOFF_TIMEOUT_MIN give a
+// later round more room to answer. The defaults are round 1's, which
+// cut off about half of two models' answers in round 3.
+const NUM_CTX = Number(Deno.env.get("BAKEOFF_NUM_CTX") ?? 32_768);
 
-const NUM_PREDICT = 24_576;
+const NUM_PREDICT = Number(Deno.env.get("BAKEOFF_NUM_PREDICT") ?? 24_576);
 
-const REQUEST_TIMEOUT_MS = 25 * 60_000;
+const TIMEOUT_MIN = Number(Deno.env.get("BAKEOFF_TIMEOUT_MIN") ?? 25);
+
+const REQUEST_TIMEOUT_MS = TIMEOUT_MIN * 60_000;
 
 const KEEP_ALIVE = "15m";
 
@@ -193,6 +198,19 @@ export async function provenance(model: string): Promise<Provenance> {
   provenanceCache.set(model, result);
 
   return result;
+}
+
+// The limits in force, so a runner can save them with each record.
+export function limits(): {
+  numCtx: number;
+  numPredict: number;
+  timeoutMin: number;
+} {
+  return {
+    numCtx: NUM_CTX,
+    numPredict: NUM_PREDICT,
+    timeoutMin: TIMEOUT_MIN,
+  };
 }
 
 export async function ask(
