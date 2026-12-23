@@ -9,7 +9,9 @@
 
 const ROOT = new URL(".", import.meta.url).pathname;
 
-const OUT = `${ROOT}results/memory.json`;
+// BAKEOFF_MEMORY_OUT sends a later round's sizes to its own file.
+const OUT = Deno.env.get("BAKEOFF_MEMORY_OUT") ??
+  `${ROOT}results/memory.json`;
 
 const OLLAMA = "http://127.0.0.1:11434";
 
