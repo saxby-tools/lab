@@ -1,0 +1,68 @@
+[
+  {
+    "model": "qwen3.8:27b",
+    "numCtx": 131072,
+    "lines": 3664,
+    "promptTokens": 55696,
+    "loadedGib": 33.1,
+    "runnerRssGib": 15,
+    "contextLength": 131072,
+    "runner": "mlx",
+    "error": null
+  },
+  {
+    "model": "qwen3.8:27b",
+    "numCtx": 131072,
+    "lines": 7787,
+    "promptTokens": 119601,
+    "loadedGib": 33.1,
+    "runnerRssGib": 15.1,
+    "contextLength": 131072,
+    "runner": "mlx",
+    "error": null
+  },
+  {
+    "model": "qwen4:35b-a3b-nvfp4",
+    "numCtx": 131072,
+    "lines": 3658,
+    "promptTokens": 55614,
+    "loadedGib": 33.4,
+    "runnerRssGib": 23,
+    "contextLength": 131072,
+    "runner": "mlx",
+    "error": null
+  },
+  {
+    "model": "qwen4:35b-a3b-nvfp4",
+    "numCtx": 131072,
+    "lines": 7774,
+    "promptTokens": 119411,
+    "loadedGib": 33.4,
+    "runnerRssGib": 23.1,
+    "contextLength": 131072,
+    "runner": "mlx",
+    "error": null
+  },
+  {
+    "model": "muse-glimmer-1.5:30b-nvfp4",
+    "numCtx": 131072,
+    "lines": 4439,
+    "promptTokens": 54643,
+    "loadedGib": 27.6,
+    "runnerRssGib": 17.5,
+    "contextLength": 131072,
+    "runner": "mlx",
+    "error": null
+  },
+  {
+    "model": "muse-glimmer-1.5:30b-nvfp4",
+    "numCtx": 131072,
+    "lines": 9433,
+    "promptTokens": 117068,
+    "loadedGib": 27.6,
+    "runnerRssGib": 17.5,
+    "contextLength": 131072,
+    "runner": "mlx",
+    "error": null
+  }
+]
