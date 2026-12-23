@@ -301,4 +301,26 @@ makes any change to Saxby's config. A lab session does not touch it.
 
 ###  Decided after the plan
 
-Nothing so far.
+Times are EST on Dec. 23, 2026.
+
+- **12:40 a.m., before any contestant ran: the control is not a GGUF
+  build.** The plan above says all three tags are 4-bit GGUF builds on
+  Ollama's standard engine. That came from the handoff brief and was
+  not checked until the challengers were pulled. Ollama reports the
+  local `qwen3.8:27b` as `safetensors`, `nvfp4`, which is an MLX
+  build. The two challenger tags are GGUF and load on the `llamacpp`
+  runner. As planned, then, the control and the challengers differ in
+  engine and in 4-bit format as well as in model. Fully passing runs
+  can still be compared, with that caveat stated. Seconds and tokens
+  per second cannot be compared like for like between the control and
+  a challenger. Whether to test the challengers' MLX builds instead
+  is Niko's call, and this list will say what was chosen before any
+  challenger runs.
+- **12:40 a.m.: the pulled IDs match the plan.** `2590105c1e3f` for
+  Qwen4 and `3f2693b5ab12` for Glimmer. Ollama reports the Qwen4 tag
+  as `Q4_K_M` with 56.4B parameters and the Glimmer tag as `Q4_K_S`
+  with 27.9B. Those are recorded as reported.
+- **12:40 a.m.: a load check, not a task.** Each challenger was sent
+  "Reply with the single word: ready" once, to prove it loads on this
+  Ollama build. Both answered and both thought first. No task was
+  shown to either.
