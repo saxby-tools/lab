@@ -1,0 +1,38 @@
+{
+  "qwen3.8:27b": {
+    "served": {
+      "gib": 41.1,
+      "vramGib": 41.1,
+      "context": 262144
+    },
+    "fixed128k": {
+      "gib": 33.1,
+      "vramGib": 33.1,
+      "context": 131072
+    }
+  },
+  "qwen4:35b-a3b-nvfp4": {
+    "served": {
+      "gib": 35.9,
+      "vramGib": 35.9,
+      "context": 262144
+    },
+    "fixed128k": {
+      "gib": 33.4,
+      "vramGib": 33.4,
+      "context": 131072
+    }
+  },
+  "muse-glimmer-1.5:30b-nvfp4": {
+    "served": {
+      "gib": 29.3,
+      "vramGib": 29.3,
+      "context": 262144
+    },
+    "fixed128k": {
+      "gib": 27.6,
+      "vramGib": 27.6,
+      "context": 131072
+    }
+  }
+}
