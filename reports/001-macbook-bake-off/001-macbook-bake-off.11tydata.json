@@ -11,6 +11,8 @@
     "Qwen3-Coder-Next": 6,
     "Coder-Next": 6,
     "Granite": 7,
-    "bge-m3": 8
+    "bge-m3": 8,
+    "Qwen4 35B": 6,
+    "Muse Glimmer 1.5": 3
   }
 }
