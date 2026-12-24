@@ -282,6 +282,23 @@ days as 120 entries in a Markdown file; a one-reply-at-a-time page
 with number keys got it rated. The chore is the blocker, so remove
 the chore.
 
+**A limit carried over from an earlier round is a choice, and the
+first answers get read.** Report 001's round 3 made its tasks harder,
+left thinking on and kept round 1's cap of 24,576 tokens per answer.
+Two of three models were cut off on about half their runs, 12 hours
+of the Mac were spent, and the verdict could not be read. The warning
+was in the first answer, which used half the cap. So a token, context
+or time limit goes in the plan with its reason, any limit that could
+decide the result is put to Niko with the hours the run will cost
+before it starts, and the first few answers are checked against the
+limits before a long run is left alone.
+
+**A long run is started so it outlives the session.** Round 4 of
+report 001 died mid-answer when the session that launched it ended.
+Start a run of more than a few minutes detached, keep its process id
+under `.scratch/report-NNNN/`, and make every runner skip what is
+already saved, so a restart redoes nothing.
+
 **Follow-up questions are preregistered with a hypothesis, including
 the one you expect to be wrong.** Report 002's round 4 predicted no
 change and was wrong by 22 points; that is the useful outcome.
